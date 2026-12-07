@@ -63,6 +63,9 @@ Open the app, enter a lead, and click **Analyze Lead**. I used these inputs to c
 | `https://www.houstonroofingonline.com` | Sales brief from a company website |
 | `BrightPlay Turf – Artificial Turf & Landscaping, Chicago IL` | Official website discovered by name and location, followed by a sales brief |
 
+### Sample output
+
+![Sales Intelligence Automator showing a generated sales brief](docs/sample-output.png)
 
 To test FastAPI directly, open Swagger, select **POST /analyze**, and send `{"lead":"https://www.houstonroofingonline.com"}`. The **GET /health** endpoint checks whether the API is running. [Swagger UI](http://127.0.0.1:8000/docs)
 
